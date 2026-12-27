@@ -71,19 +71,19 @@ class FrenchAdjective(Adjective):
                     print("Masculin Singulier:", f"{self.masc_sing_form}/{self.masc_sing_before_vowel}","(e.g., Il est un",
                           self.masc_sing_form, "mari. Il est un", self.masc_sing_before_vowel, "homme.)")
             else:
-                print("Masculin Singulier:", self.masc_sing_form, "(e.g., Il est un homme", f"{self.masc_sing_form}.)")
+                print("Masculin Singulier:", self.masc_sing_form, "(e.g., C'est un homme", f"{self.masc_sing_form}.)")
             if self.before_noun:
-                print("Féminin Singulier:", self.fem_sing_form, "(e.g., Elle est une", self.fem_sing_form, "femme.)")
+                print("Féminin Singulier:", self.fem_sing_form, "(e.g., C'est une", self.fem_sing_form, "femme.)")
             else:
-                print("Féminin Singulier:", self.fem_sing_form, "(e.g., Elle est une femme", f"{self.fem_sing_form}.)")
+                print("Féminin Singulier:", self.fem_sing_form, "(e.g., C'est une femme", f"{self.fem_sing_form}.)")
             if self.before_noun:
-                print("Masculin Pluriel:", self.masc_plur_form, "(e.g., Ils sont des", self.masc_plur_form, "hommes.)")
+                print("Masculin Pluriel:", self.masc_plur_form, "(e.g., Ce sont des", self.masc_plur_form, "hommes.)")
             else:
-                print("Masculin Pluriel:", self.masc_plur_form, "(e.g., Ils sont des hommes", f"{self.masc_plur_form}.)")
+                print("Masculin Pluriel:", self.masc_plur_form, "(e.g., Ce sont des hommes", f"{self.masc_plur_form}.)")
             if self.before_noun:
-                print("Féminin Pluriel:", self.fem_plur_form, "(e.g., Elles sont des", self.fem_plur_form, "femmes.)")
+                print("Féminin Pluriel:", self.fem_plur_form, "(e.g., Ce sont des", self.fem_plur_form, "femmes.)")
             else:
-                print("Féminin Pluriel:", self.fem_plur_form, "(e.g., Elles sont des femmes", f"{self.fem_plur_form}.)")
+                print("Féminin Pluriel:", self.fem_plur_form, "(e.g., Ce sont des femmes", f"{self.fem_plur_form}.)")
         else:
             print("Masculin Singulier:", self.masc_sing_form, "(e.g., Il est", f"{self.masc_sing_form}.)")
             print("Masculin Pluriel:", self.masc_plur_form, "(e.g., Ils sont", f"{self.masc_plur_form}.)")
