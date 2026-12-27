@@ -41,6 +41,11 @@ class SubjectPronoun:
                 self.eng_def = "you all"
             else:
                 self.eng_def = "they"
+        self.alt_person_num = None
+        self.alt_is_plural = None
+        self.alt_is_formal = None
+        self.alt_eng_def = None
+        self.conj_label = None
 
     def __str__(self):
         return self.subject_pronoun

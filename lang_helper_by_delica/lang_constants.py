@@ -14,6 +14,15 @@ FRENCH_WORD_GENDERS = [FEMININE, MASCULINE, BOTH_GENDERS]
 SPANISH_WORD_GENDERS = [FEMININE, MASCULINE, BOTH_GENDERS]
 FRENCH_VOWELS = ["a", "e", "é", "è", "i", "o", "u"]
 
+FRENCH_I_CONJ_LABEL = "conjugates like je"
+FRENCH_YOU_CONJ_LABEL = "conjugates like tu"
+FRENCH_HE_CONJ_LABEL = "conjugates like il"
+FRENCH_WE_CONJ_LABEL = "conjugates like nous"
+FRENCH_YOU_ALL_CONJ_LABEL = "conjugates like vous"
+FRENCH_THEY_CONJ_LABEL = "conjugates like they"
+FRENCH_CONJUGATION_PATTERNS = [FRENCH_I_CONJ_LABEL, FRENCH_YOU_CONJ_LABEL, FRENCH_HE_CONJ_LABEL, FRENCH_WE_CONJ_LABEL,
+                               FRENCH_YOU_ALL_CONJ_LABEL, FRENCH_THEY_CONJ_LABEL]
+
 EARLY_MORNING = "early morning"
 MID_MORNING = "mid morning"
 LATE_MORNING = "late morning"
