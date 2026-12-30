@@ -4,7 +4,7 @@ import error_helper_by_delica as error_lib
 import lang_helper_by_delica.SubjectPronoun as SubjectPronoun
 
 class FrenchSubjectPronoun(SubjectPronoun):
-    def __init__(self, pronoun, person_num, is_plural=False, is_formal=False, gender=BOTH_GENDERS):
+    def __init__(self, pronoun: str, person_num, is_plural=False, is_formal=False, gender=BOTH_GENDERS):
         super().__init__(pronoun, person_num, is_plural, is_formal, gender)
         if self.subject_pronoun == "je":
             self.conj_label = FRENCH_I_CONJ_LABEL
